@@ -1,6 +1,6 @@
 # Chika Mandiri - Jasa Sedot WC & Saluran Mampet JABODETABEK
 
-Proyek ini adalah sistem *landing page* dan profil perusahaan untuk **Chika Mandiri**, penyedia jasa sedot WC dan pelancaran saluran mampet profesional di area JABODETABEK.
+Proyek ini adalah sistem *landing page* dan profil perusahaan untuk **Chika Mandiri**, penyedia jasa sedot WC dan pelancaran saluran mampet profesional di area LAMPUNG.
 
 Awalnya dibangun menggunakan **Laravel + React (Inertia.js)**, proyek ini telah dimigrasi sepenuhnya ke **Next.js (App Router)** untuk performa, SEO, dan *Developer Experience* yang lebih baik.
 
