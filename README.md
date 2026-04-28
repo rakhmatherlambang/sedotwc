@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chika Mandiri - Jasa Sedot WC & Saluran Mampet JABODETABEK
 
-## Getting Started
+Proyek ini adalah sistem *landing page* dan profil perusahaan untuk **Chika Mandiri**, penyedia jasa sedot WC dan pelancaran saluran mampet profesional di area JABODETABEK.
 
-First, run the development server:
+Awalnya dibangun menggunakan **Laravel + React (Inertia.js)**, proyek ini telah dimigrasi sepenuhnya ke **Next.js (App Router)** untuk performa, SEO, dan *Developer Experience* yang lebih baik.
+
+## 🚀 Teknologi yang Digunakan
+
+- **Framework:** [Next.js 16+](https://nextjs.org/) (App Router)
+- **Library UI:** [React 19+](https://react.dev/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Ikon:** [Lucide React](https://lucide.dev/)
+- **Animasi:** [Framer Motion](https://www.framer.com/motion/)
+- **Komponen Interaktif:** [Headless UI](https://headlessui.com/)
+
+## 🛠️ Panduan Menjalankan Proyek (Development)
+
+1. Pastikan Anda sudah menginstal Node.js di komputer Anda.
+2. Buka terminal dan masuk ke direktori proyek.
+3. Instal semua dependensi yang dibutuhkan:
+
+```bash
+npm install
+```
+
+4. Jalankan *development server*:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Buka [http://localhost:3000](http://localhost:3000) di browser Anda untuk melihat hasilnya.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Struktur Direktori Utama
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/`: Berisi pengaturan App Router Next.js (`layout.tsx`, `page.tsx`, `globals.css`).
+- `Components/`: Berisi kumpulan komponen React yang digunakan dalam aplikasi.
+  - `Landing/`: Komponen spesifik untuk halaman *landing page* (Hero, Services, About, Contact, dll).
+  - `Pages/`: Berisi komponen halaman utama (contoh: `Welcome.jsx` sebagai halaman beranda).
+- `public/`: Direktori untuk menyimpan aset publik seperti gambar dan ikon.
 
-## Learn More
+## 📝 Catatan Migrasi (Dari Laravel/Inertia ke Next.js)
 
-To learn more about Next.js, take a look at the following resources:
+Proses migrasi yang telah dilakukan mencakup:
+- Mengubah *entry point* dari *routing* Laravel/Inertia menjadi `app/page.tsx`.
+- Menghapus dependensi dan *import* spesifik `@inertiajs/react` (`Link`, `useForm`, `Head`).
+- Mengganti `useForm` dari Inertia dengan implementasi *state* React standar (`useState`).
+- Memindahkan *metadata* (SEO) ke dalam konfigurasi `metadata` bawaan Next.js di `app/layout.tsx`.
+- Menambahkan *directive* `"use client"` pada komponen-komponen yang menggunakan *hook* React atau pustaka sisi klien (*client-side*).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Dibuat menggunakan create-next-app*
